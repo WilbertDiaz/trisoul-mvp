@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TriSoul | Find Your Perfect Gift</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <!-- Ambient Background -->
+  <div class="ambient-bg">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Global Nav -->
+  <nav class="global-nav">
+    <a href="#" class="back-link">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <line x1="19" y1="12" x2="5" y2="12"></line>
+        <polyline points="12 19 5 12 12 5"></polyline>
+      </svg>
+      Back to TriSoul.com
+    </a>
+    <div class="nav-links">
+      <a href="#">Shop</a>
+      <a href="#">Collections</a>
+      <a href="#">Our Story</a>
+    </div>
+  </nav>
+
+  <header class="header">
+    <img src="/images/logo.png" alt="TriSoul Logo" class="brand-logo"
+      onerror="this.onerror=null; this.alt='[ Please save your logo image as public/images/logo.png ]'; this.style.fontSize='14px'; this.style.color='gray';">
+    <p class="tagline">Personalized experiences & gifts for the soul</p>
+  </header>
+
+  <main class="container">
+
+    <!-- Quiz Progress -->
+    <div class="progress-wrapper" id="progress-wrapper"
+      style="display: none; opacity: 0; transition: opacity 0.5s ease;">
+      <div class="progress-track">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <p class="progress-text" id="progress-text">Step 1 of 4</p>
+    </div>
+
+    <!-- Hero / Intro -->
+    <section id="step-intro" class="step-card active">
+      <h1>Find the Perfect Detail</h1>
+      <p>Let us help you curate an unforgettable experience in just 4 simple questions.</p>
+      <button class="btn-primary" onclick="startQuiz()">Start Now</button>
+    </section>
+
+    <!-- Q1 -->
+    <section id="step-q1" class="step-card">
+      <h2>Who is this special detail for?</h2>
+      <div class="options-grid">
+        <button class="option-btn" onclick="selectAnswer(1, 'A')">My Partner</button>
+        <button class="option-btn" onclick="selectAnswer(1, 'B')">A Friend</button>
+        <button class="option-btn" onclick="selectAnswer(1, 'C')">Family Member</button>
+        <button class="option-btn" onclick="selectAnswer(1, 'D')">Someone Special</button>
+      </div>
+    </section>
+
+    <!-- Q2 Dynamic Container -->
+    <section id="step-q2" class="step-card">
+      <h2 id="q2-title">Question 2</h2>
+      <div id="q2-options" class="options-grid"></div>
+    </section>
+
+    <!-- Q3 Dynamic Container -->
+    <section id="step-q3" class="step-card">
+      <h2 id="q3-title">Question 3</h2>
+      <div id="q3-options" class="options-grid"></div>
+    </section>
+
+    <!-- Q4 Dynamic Container -->
+    <section id="step-q4" class="step-card">
+      <h2 id="q4-title">Question 4</h2>
+      <div id="q4-options" class="options-grid"></div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="step-contact" class="step-card">
+      <h2>Just one last step...</h2>
+      <p>Where should we send your personalized recommendation?</p>
+      <form id="contact-form" onsubmit="submitForm(event)">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" required placeholder="Jane Doe">
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" required placeholder="jane@example.com">
+        </div>
+        <div class="form-group">
+          <label for="whatsapp">WhatsApp Number</label>
+          <input type="tel" id="whatsapp" required placeholder="+1 234 567 8900">
+        </div>
+        <div class="form-group">
+          <label for="specialDate">Special Date (Optional)</label>
+          <input type="date" id="specialDate">
+        </div>
+        <button type="submit" class="btn-primary" id="submit-btn">Reveal My Gift</button>
+      </form>
+    </section>
+
+    <!-- Loading State -->
+    <section id="step-loading" class="step-card">
+      <div class="spinner"></div>
+      <h2>Curating your perfect match...</h2>
+      <p>Our algorithms are finding the best TriSoul experience.</p>
+    </section>
+
+    <!-- Results -->
+    <section id="step-result" class="step-card result-card">
+      <div class="result-badge" id="result-category">Category</div>
+      <h1 id="result-title">Your Recommended Gift</h1>
+      <p id="result-desc">Description goes here...</p>
+
+      <!-- Placeholder for image if available -->
+      <div class="image-placeholder" id="result-image-container">
+        <!-- Image injected via JS -->
+      </div>
+
+      <button class="btn-primary mt-4" onclick="window.location.reload()">Start Over</button>
+    </section>
+
+  </main>
+
+  <script src="/js/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,101 @@
+[
+    {
+        "decisionPattern": "A-A-*",
+        "recommendationCategory": "Classic",
+        "recommendationLabel": "Classic Romantic Box",
+        "recommendationText": "Our perfect curation for expressing pure love to your romantic partner.",
+        "imageUrls": [
+            "/images/classic-romantic.jpg"
+        ]
+    },
+    {
+        "decisionPattern": "A-D-*",
+        "recommendationCategory": "Intense",
+        "recommendationLabel": "Extreme Passion Kit",
+        "recommendationText": "Designed for an intensely passionate and unforgettable experience with your loved one.",
+        "imageUrls": [
+            "/images/passion-kit.jpg"
+        ]
+    },
+    {
+        "decisionPattern": "B-C-*",
+        "recommendationCategory": "Gratitude",
+        "recommendationLabel": "Unforgettable Memory Box",
+        "recommendationText": "A special way to show deep gratitude and appreciation to your friend.",
+        "imageUrls": [
+            "/images/memory-box.jpg"
+        ]
+    },
+    {
+        "decisionPattern": "C-A-*",
+        "recommendationCategory": "Gratitude",
+        "recommendationLabel": "Unforgettable Memory Box",
+        "recommendationText": "A special way to show deep gratitude and affection to your family member.",
+        "imageUrls": [
+            "/images/memory-box.jpg"
+        ]
+    },
+    {
+        "decisionPattern": "B-A-*",
+        "recommendationCategory": "Party",
+        "recommendationLabel": "Chill Party Box",
+        "recommendationText": "The perfect relaxing birthday gift to celebrate your best friend.",
+        "imageUrls": [
+            "/images/party-box.jpg"
+        ]
+    },
+    {
+        "decisionPattern": "D-A-*",
+        "recommendationCategory": "Mystery",
+        "recommendationLabel": "Sweet Mystery Detail",
+        "recommendationText": "A subtle and sweet gesture meticulously designed to spark their curiosity.",
+        "imageUrls": [
+            "/images/mystery-detail-1.jpg"
+        ]
+    },
+    {
+        "decisionPattern": "D-D-*",
+        "recommendationCategory": "Mystery",
+        "recommendationLabel": "Sweet Mystery Detail",
+        "recommendationText": "A pleasantly bold move that they won't expect but will absolutely love.",
+        "imageUrls": [
+            "/images/mystery-detail-2.jpg"
+        ]
+    },
+    {
+        "decisionPattern": "A-*-*",
+        "recommendationCategory": "Experience",
+        "recommendationLabel": "TriSoul Partner Experience",
+        "recommendationText": "A premium curated experience thoughtfully designed just for the two of you.",
+        "imageUrls": [
+            "/images/partner-experience.jpg"
+        ]
+    },
+    {
+        "decisionPattern": "B-*-*",
+        "recommendationCategory": "Friends",
+        "recommendationLabel": "TriSoul Friends Box",
+        "recommendationText": "Celebrate and strengthen your beautiful friendship with this amazing kit.",
+        "imageUrls": [
+            "/images/friends-box.jpg"
+        ]
+    },
+    {
+        "decisionPattern": "C-*-*",
+        "recommendationCategory": "Family",
+        "recommendationLabel": "TriSoul Family Detail",
+        "recommendationText": "Show your beloved family how much they uniquely mean to you over the years.",
+        "imageUrls": [
+            "/images/family-detail.jpg"
+        ]
+    },
+    {
+        "decisionPattern": "D-*-*",
+        "recommendationCategory": "Special",
+        "recommendationLabel": "TriSoul Special Surprise",
+        "recommendationText": "The absolute perfect surprise crafted for someone truly special and unique in your life.",
+        "imageUrls": [
+            "/images/special-surprise.jpg"
+        ]
+    }
+]
